@@ -1,57 +1,103 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
-This document proves the following, if and only if it is signed by a PGP key you trust as mine.
+This document contains a list of my identities that you can use to verify if an account is mine.
 
-1. This document is authentic and trustworthy.
-2. I own and plan on holding onto the following domain(s):
-  a. zirco.dev
-  b. logandevine.com
-3. I own and the following domains, but may not plan on renewing them:
-  a. ispresencefixedyet.com (expires 2027-06-08)
-4. I previously owned the following domain(s):
-  a. 0xlogn.dev
-5. I own and control the following OpenSSH ED25519 key:
-  ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPRFZdblnTFgWy1YpDUpf6FUyvgC6dbOh5+VbRgvrNQC logan@zirco.dev
-  My prior SSH key, with the fingerprint SHA256:5B/5RhsXx5SmsyNsW+uGSnDS6MQ9fH50smpqFB5LrgU has been COMPROMISED.
-  DO NOT TRUST THAT KEY.
-6. I own and control the following PGP public key:
-  67FAAA655DBD691E7957E0951594E544D8F8F21E Logan Devine <logan@zirco.dev>
-  The key can be obtained in the following places:
-  a. https://zirco.dev/pgp/logn.pub
-  b. Via WKD on logan@zirco.dev (https://zirco.dev/.well-known/openpgpkey/hu/ek3gkqeibgduw1wr4sb84z1cwymypjp9)
-  c. Via the keys.openpgp.org keyserver
-  Please regularly update my key via WKD or the https URL, only use the keyserver as a fallback.
-7. I own and control the trusted sessions of the following Matrix accounts:
-  a. @logn:zirco.dev (preferred)
-  b. @logn:uwu.zirco.dev
-  c. @logn:unredacted.org
-  d. @logn:starstruck.systems
-  e. @logn-morg:matrix.org
-8. I own and control the following Git accounts, alongside others:
-  a. github.com/thetayloredman
-  b. git.char.systems/ln
-9. All of my commits should be signed with the PGP key listed above. Treat unsigned commits with caution,
-   but they are not always malicious.
-10. I own, control, and receive mail at all of the email addresses under @zirco.dev.
-11. I own and control the Discord account @0xlogn
+You should NEVER trust an account claiming to be me, unless either this SIGNED AND IN-DATE document
+lists the account, or a document of appropriate authority can be produced with a valid PGP signature.
+When in doubt, rely on this list.
 
-You should NEVER trust an account claiming to be me, unless either this SIGNED AND IN-DATE document lists the account, or a document of appropriate authority can be
-produced with a valid PGP or SSH signature. When in doubt, rely on this list.
-
-This document was last updated: 2026-08-02
-This document is valid until:   2028-03-14 (when the associated PGP subkey expires)
+This document was last updated: 2026-12-28
+This document is valid until:   2028-03-14 (when my 2026 PGP subkeys expire)
 
 This document may be updated sooner if changes are relevant.
 
+Canonical URL: https://github.com/thetayloredman/proof
+
 Mirrors:
-a. https://github.com/thetayloredman/proof
-b. https://git.char.systems/ln/proof
+a. https://git.char.systems/ln/proof
+
+- ----------------------------------------------------------------------------------------------------
+
+This document MUST be verified with a PGP key independently established to belong to me before its
+contents can be trusted.
+
+$ wget https://raw.githubusercontent.com/thetayloredman/proof/refs/heads/main/proof.txt
+$ curl https://zirco.dev/pgp/logn.pub | gpg --import
+$ gpg --verify proof.txt
+
+If the signature is intact, you should see a result similar to:
+
+gpg: Signature made Tue Aug 11 10:44:40 2026 PDT
+gpg:                using EDDSA key 1CBB1085E94E159FC2D7ED6B6C154E1DBCF538F4
+gpg: Good signature from "Logan Devine <logan@zirco.dev>"
+
+Before continuing, verify:
+1. You trust the key being used to sign this document to an appropriate level of scrutiny.
+   If desired, ask me from an account you are confident is mine, and I can attest to the key.
+2. The date of the signature matches the "last updated" date of this document, above.
+
+- ----------------------------------------------------------------------------------------------------
+
+This document proves the following, IF AND ONLY IF it is signed by a PGP key you trust as mine.
+
+ 1. This document is authentic and trustworthy.
+
+ 2. I own and plan on holding onto the following domain(s):
+    a. zirco.dev                Next renewal: 2027-11-17
+    b. logandevine.com          Next renewal: 2027-08-08
+
+ 3. I own and the following domains, but may not plan on renewing them:
+    a. ispresencefixedyet.com   Next renewal: 2027-06-08
+
+ 4. I previously owned the following domain(s):
+    a. 0xlogn.dev
+
+ 5. I own and control the following OpenSSH ED25519 key:
+    > ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPRFZdblnTFgWy1YpDUpf6FUyvgC6dbOh5+VbRgvrNQC logan@zirco.dev
+    Fingerprint: SHA256:vv+1abYVQQL8O6eICyk4N6BmVXxWF5NH8v0LUQkpToo
+
+    My prior SSH key, with the fingerprint SHA256:5B/5RhsXx5SmsyNsW+uGSnDS6MQ9fH50smpqFB5LrgU has been COMPROMISED.
+    DO NOT TRUST THAT KEY.
+
+ 6. I own and control the following PGP public key, and all of its signed subkeys:
+    67FAAA655DBD691E7957E0951594E544D8F8F21E Logan Devine <logan@zirco.dev>
+
+    The key can be obtained in the following places:
+    a. https://zirco.dev/pgp/logn.pub
+    b. Via WKD on logan@zirco.dev (https://zirco.dev/.well-known/openpgpkey/hu/ek3gkqeibgduw1wr4sb84z1cwymypjp9)
+    c. Via the keys.openpgp.org keyserver
+
+    Please regularly update my key via WKD or the https URL, only use the keyserver as a fallback.
+    As a rule, I generally generate new subkeys every year or two.
+
+ 7. I control the trusted sessions of the following Matrix accounts, hosted on infrastructure I control:
+    a. @logn:zirco.dev (preferred)      Master key: zdUC fS3A HpzE MEVn fxIP oBp+ T7uu V3An NEvj xEPS hr0
+    b. @logn:uwu.zirco.dev              Master key: htUy u6QX J9+W flH9 KILE femF DOcv 5bOv qCjW RadJ 7tU
+    c. @logn:ispresencefixedyet.com     Master key: rfbT E+HG Jjac 2v0B cpMQ HDUZ b4p/ htiW vEyI 1DZs cYk
+
+ 8. I own and control the trusted sessions of the following Matrix accounts:
+    a. @logn:starstruck.systems         Master key: s2jS pruh V3Tn 1nXA V9HW /hmY aFvU Qpgz 4xcn Evmo 6fs
+    b. @logn:unredacted.org             Master key: sV8+ e0NJ haxx 4fif Gsiz qZYC FZbl O3aZ l6Ya oiFE iTc
+    c. @logn-morg:matrix.org            Master key: Mf2n 6tPo RaVj w74M Xk8n HGLb B5yw Oznc tS9D g3Uq vQA
+
+ 9. I own and control the following Git accounts, alongside others:
+    a. github.com/thetayloredman
+    b. codeberg.org/0xlogn
+    c. git.char.systems/ln
+    d. forgejo.ellis.link/thetayloredman
+
+10. All of my commits should be signed with the PGP key listed above. Treat unsigned commits with caution,
+    but they are not always malicious.
+
+11. I own, control, and receive mail at all of the email addresses under @zirco.dev.
+
+12. I own and control the Discord account @0xlogn
 
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQcuxCF6U4Vn8LX7WtsFU4dvPU49AUCantfiAAKCRBsFU4dvPU4
-9O/dAPwNRYrZ3umaJwurKuFg24GGnejDuRJBlIml8HVjQz0kqAEA92O9hZa7OsqM
-9Dv25G0/Xzp0CPyKBOOoMznq9HlvRg0=
-=XEXC
+iHUEARYKAB0WIQQcuxCF6U4Vn8LX7WtsFU4dvPU49AUCazLQmQAKCRBsFU4dvPU4
+9FghAP0TODX6mIXqipjJG0x3mRAfGoBFFRAiZYkWDg8sB3LDlgEA86K80PlxhdqQ
+XnIAWhJjdM1yiews77QrJw2OAsbYPQk=
+=85Td
 -----END PGP SIGNATURE-----

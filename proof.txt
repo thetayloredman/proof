@@ -17,7 +17,7 @@ Canonical URL: https://github.com/thetayloredman/proof
 Mirrors:
 a. https://git.char.systems/ln/proof
 
-- - ----------------------------------------------------------------------------------------------------
+- ----------------------------------------------------------------------------------------------------
 
 This document MUST be verified with a PGP key independently established to belong to me before its
 contents can be trusted.
@@ -37,7 +37,7 @@ Before continuing, verify:
    If desired, ask me from an account you are confident is mine, and I can attest to the key.
 2. The date of the signature matches the "last updated" date of this document, above.
 
-- - ----------------------------------------------------------------------------------------------------
+- ----------------------------------------------------------------------------------------------------
 
 This document proves the following, IF AND ONLY IF it is signed by a PGP key you trust as mine.
 
@@ -96,8 +96,8 @@ This document proves the following, IF AND ONLY IF it is signed by a PGP key you
 
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQcuxCF6U4Vn8LX7WtsFU4dvPU49AUCazLRMgAKCRBsFU4dvPU4
-9LrvAQDAKS2R5KYxnI1TdjVovEzTxQH+P3hOYW6/laeum5s65QD/VyrDjTXoTo4/
-B5KDcsySFyvM197OvWD1ylUlMlPXugY=
-=86+D
+iHUEARYKAB0WIQQcuxCF6U4Vn8LX7WtsFU4dvPU49AUCazLRZwAKCRBsFU4dvPU4
+9PUGAP4oDF09WbMmS6iqq1DM20VQa/Ye++omZt/kpY7+pyJW3QD9H0GR3BDyz4Y+
+1XQLIHtJavvgEw0Zrq8qDprt24IIdAU=
+=lPV2
 -----END PGP SIGNATURE-----

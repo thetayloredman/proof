@@ -17,7 +17,7 @@ Canonical URL: https://github.com/thetayloredman/proof
 Mirrors:
 a. https://git.char.systems/ln/proof
 
-- ----------------------------------------------------------------------------------------------------
+- - ----------------------------------------------------------------------------------------------------
 
 This document MUST be verified with a PGP key independently established to belong to me before its
 contents can be trusted.
@@ -37,7 +37,7 @@ Before continuing, verify:
    If desired, ask me from an account you are confident is mine, and I can attest to the key.
 2. The date of the signature matches the "last updated" date of this document, above.
 
-- ----------------------------------------------------------------------------------------------------
+- - ----------------------------------------------------------------------------------------------------
 
 This document proves the following, IF AND ONLY IF it is signed by a PGP key you trust as mine.
 
@@ -71,12 +71,12 @@ This document proves the following, IF AND ONLY IF it is signed by a PGP key you
     Please regularly update my key via WKD or the https URL, only use the keyserver as a fallback.
     As a rule, I generally generate new subkeys every year or two.
 
- 7. I control the trusted sessions of the following Matrix accounts, hosted on infrastructure I control:
+ 7. I control the trusted sessions of the following Matrix accounts, hosted on infrastructure I manage:
     a. @logn:zirco.dev (preferred)      Master key: zdUC fS3A HpzE MEVn fxIP oBp+ T7uu V3An NEvj xEPS hr0
     b. @logn:uwu.zirco.dev              Master key: htUy u6QX J9+W flH9 KILE femF DOcv 5bOv qCjW RadJ 7tU
     c. @logn:ispresencefixedyet.com     Master key: rfbT E+HG Jjac 2v0B cpMQ HDUZ b4p/ htiW vEyI 1DZs cYk
 
- 8. I own and control the trusted sessions of the following Matrix accounts:
+ 8. I control the trusted sessions of the following Matrix accounts:
     a. @logn:starstruck.systems         Master key: s2jS pruh V3Tn 1nXA V9HW /hmY aFvU Qpgz 4xcn Evmo 6fs
     b. @logn:unredacted.org             Master key: sV8+ e0NJ haxx 4fif Gsiz qZYC FZbl O3aZ l6Ya oiFE iTc
     c. @logn-morg:matrix.org            Master key: Mf2n 6tPo RaVj w74M Xk8n HGLb B5yw Oznc tS9D g3Uq vQA
@@ -96,8 +96,8 @@ This document proves the following, IF AND ONLY IF it is signed by a PGP key you
 
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQcuxCF6U4Vn8LX7WtsFU4dvPU49AUCazLQmQAKCRBsFU4dvPU4
-9FghAP0TODX6mIXqipjJG0x3mRAfGoBFFRAiZYkWDg8sB3LDlgEA86K80PlxhdqQ
-XnIAWhJjdM1yiews77QrJw2OAsbYPQk=
-=85Td
+iHUEARYKAB0WIQQcuxCF6U4Vn8LX7WtsFU4dvPU49AUCazLRMgAKCRBsFU4dvPU4
+9LrvAQDAKS2R5KYxnI1TdjVovEzTxQH+P3hOYW6/laeum5s65QD/VyrDjTXoTo4/
+B5KDcsySFyvM197OvWD1ylUlMlPXugY=
+=86+D
 -----END PGP SIGNATURE-----
